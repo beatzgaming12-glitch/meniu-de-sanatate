@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meniu Sănătos</title>
+
+<style>
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#f4fff7,#e8f5e9);
+    color:#2e2e2e;
+}
+
+header{
+    text-align:center;
+    padding:40px 20px;
+    background:#2e7d32;
+    color:white;
+}
+
+header h1{
+    margin:0;
+    font-size:32px;
+}
+
+header p{
+    margin-top:10px;
+    opacity:0.9;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:40px 20px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h2{
+    margin-top:0;
+    color:#2e7d32;
+}
+
+.section-title{
+    font-weight:bold;
+    margin-top:15px;
+    color:#1b5e20;
+}
+
+ul{
+    padding-left:18px;
+    margin:8px 0;
+}
+
+.price{
+    margin-top:15px;
+    font-size:18px;
+    font-weight:bold;
+    color:#388e3c;
+}
+</style>
+</head>
+
+<div class="watermark">Darius Lobont Florin™</div>
+
+<style>
+.watermark{
+    position:fixed;
+    bottom:10px;
+    right:15px;
+    opacity:0.5;
+    font-size:13px;
+}
+</style>
+
+<body>
+
+<header>
+    <h1>Meniu Sănătos</h1>
+    <p>Preparat cu ingrediente proaspete și echilibrate</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>🥗 Salată Mediteraneană</h2>
+        <div class="section-title">Ingrediente:</div>
+        <ul>
+            <li>Roșii cherry</li>
+            <li>Castraveți</li>
+            <li>Măsline</li>
+            <li>Brânză feta</li>
+            <li>Ulei de măsline extravirgin</li>
+        </ul>
+
+        <div class="section-title">Mod de preparare:</div>
+        <p>Se taie legumele, se amestecă într-un bol și se adaugă brânza și uleiul de măsline.</p>
+    </div>
+
+    <div class="card">
+        <h2>🍗 Piept de Pui la Grătar</h2>
+        <div class="section-title">Ingrediente:</div>
+        <ul>
+            <li>Piept de pui</li>
+            <li>Lămâie</li>
+            <li>Usturoi</li>
+            <li>Ierburi aromatice</li>
+        </ul>
+
+        <div class="section-title">Mod de preparare:</div>
+        <p>Se marinează puiul 30 minute, apoi se gătește pe grătar până devine rumen și suculent.</p>
+    </div>
+
+    <div class="card">
+        <h2>🥣 Supă Cremă de Legume</h2>
+        <div class="section-title">Ingrediente:</div>
+        <ul>
+            <li>Morcovi</li>
+            <li>Cartofi</li>
+            <li>Dovlecel</li>
+            <li>Ceapă</li>
+        </ul>
+
+        <div class="section-title">Mod de preparare:</div>
+        <p>Legumele se fierb, apoi se pasează până se obține o textură fină și cremoasă.</p>
+    </div>
+
+</div>
+
+</body>
+</html>
